@@ -1,0 +1,405 @@
+{
+  "metadata": {
+    "siteName": "Huurbaken",
+    "defaultTitle": "Huurbaken — Directe aankoop van verhuurde woningen",
+    "defaultDescription": "Huurbaken koopt verhuurde woningen en meergezinswoningen rechtstreeks van eigenaren. Zorgvuldig, transparant en zonder tussenkomst van makelaars.",
+    "home": {
+      "title": "Huurbaken — Uw verhuurde woning verkopen? Dat kan eenvoudig.",
+      "description": "Verkoop uw verhuurde appartement, meergezinswoning of beleggingspand rechtstreeks aan Huurbaken. Discreet, helder en vrijblijvend."
+    },
+    "howItWorks": {
+      "title": "Werkwijze — Huurbaken",
+      "description": "Ontdek hoe een directe verkoop van uw verhuurde woning aan Huurbaken in drie overzichtelijke stappen verloopt."
+    },
+    "propertyOwners": {
+      "title": "Voor Eigenaren — Huurbaken",
+      "description": "Informatie voor particuliere verhuurders en vastgoedeigenaren die overwegen hun verhuurde woning of complex rechtstreeks te verkopen."
+    },
+    "about": {
+      "title": "Over Ons — Huurbaken",
+      "description": "Maak kennis met de filosofie en langetermijnvisie van Huurbaken bij de aankoop van verhuurd residentieel vastgoed."
+    },
+    "faq": {
+      "title": "Veelgestelde vragen — Huurbaken",
+      "description": "Antwoorden op veelgestelde vragen over het rechtstreeks verkopen van verhuurde woningen aan Huurbaken."
+    },
+    "contact": {
+      "title": "Contact & Woningaanvraag — Huurbaken",
+      "description": "Deel de gegevens van uw verhuurde woning voor een vrijblijvend eerste gesprek met Huurbaken."
+    },
+    "privacy": {
+      "title": "Privacyverklaring — Huurbaken",
+      "description": "Hoe Huurbaken omgaat met uw persoonsgegevens en woninginformatie."
+    },
+    "legal": {
+      "title": "Impressum & Juridische Kennisgeving — Huurbaken",
+      "description": "Juridische kennisgeving en informatie over deze conceptuele vastgoedpresentatie."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "howItWorks": "Werkwijze",
+    "propertyOwners": "Voor Eigenaren",
+    "about": "Over Ons",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "contactCta": "Vrijblijvend voorstel",
+    "languageLabel": "Taal selecteren",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "skipToContent": "Direct naar inhoud"
+  },
+  "hero": {
+    "eyebrow": "Directe vastgoedaankoop",
+    "titleLead": "Uw verhuurde woning verkopen?",
+    "titleAccent": "Dat kan eenvoudig.",
+    "title": "Uw verhuurde woning verkopen? Dat kan eenvoudig.",
+    "subtitle": "Huurbaken koopt verhuurde woningen, appartementen en meergezinswoningen rechtstreeks van eigenaren. Zonder openbare bezichtigingen en zonder makelaarscourtage.",
+    "primaryCta": "Ontvang een vrijblijvend voorstel",
+    "secondaryCta": "Hoe werkt het?",
+    "imageAlt": "Klassiek-modern Europees appartementencomplex met zandstenen gevel en smeedijzeren balkons in een rustige, groene straat"
+  },
+  "trust": {
+    "eyebrow": "Onze benadering",
+    "title": "Zekerheid en rust bij de verkoop van verhuurd vastgoed",
+    "items": [
+      {
+        "title": "Directe aankoop",
+        "description": "Zonder tussenpersonen"
+      },
+      {
+        "title": "Transparant proces",
+        "description": "U houdt de regie"
+      },
+      {
+        "title": "Snel & overzichtelijk",
+        "description": "Geen onnodige vertraging"
+      },
+      {
+        "title": "Betrouwbare partner",
+        "description": "Met oog voor de lange termijn"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Waarom Huurbaken",
+    "title": "Waarom Huurbaken?",
+    "lead": "Wij bieden vastgoedeigenaren een overzichtelijke en betrouwbare manier om verhuurde woningen te verkopen — met heldere communicatie en een persoonlijke benadering.",
+    "learnMore": "Lees meer over onze aanpak",
+    "imageAlt": "Verzorgde bakstenen en kalkstenen gevel van een Europees appartementengebouw aan een rustige woonstraat",
+    "points": [
+      {
+        "title": "Direct verkopen",
+        "description": "Geen makelaars, geen courtage."
+      },
+      {
+        "title": "Eerlijke waardering",
+        "description": "Gebaseerd op marktwaarde."
+      },
+      {
+        "title": "Persoonlijk contact",
+        "description": "Een vast aanspreekpunt."
+      },
+      {
+        "title": "Eenvoudig proces",
+        "description": "Van aanvraag tot voorstel."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "Werkwijze",
+    "title": "In drie overzichtelijke stappen naar duidelijkheid",
+    "subtitle": "Een gestructureerd en vrijblijvend traject, afgestemd op uw planning en situatie.",
+    "cta": "Bekijk de volledige werkwijze",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Deel uw woninggegevens",
+        "description": "Via ons aanvraagformulier geeft u de basisgegevens van uw verhuurde woning of gebouw door. Dit is volledig kosteloos en vrijblijvend."
+      },
+      {
+        "number": "02",
+        "title": "Persoonlijke beoordeling en gesprek",
+        "description": "Wij bekijken de verstrekte informatie zorgvuldig en nemen contact met u op voor een verkennend gesprek en eventuele aanvullende vragen."
+      },
+      {
+        "number": "03",
+        "title": "Verkenning van een mogelijke verkoop",
+        "description": "Indien het object aansluit bij ons aankoopprofiel, bespreken wij een concreet voorstel en bekijken we samen de verdere voorwaarden."
+      }
+    ]
+  },
+  "propertyTypes": {
+    "eyebrow": "Aankoopprofiel",
+    "title": "Welke objecten wij aankopen",
+    "subtitle": "Wij zijn geïnteresseerd in uiteenlopende verhuurde woonobjecten.",
+    "findOutMore": "Meer informatie",
+    "cards": [
+      {
+        "title": "Verhuurde appartementen",
+        "description": "Individuele verhuurde appartementen of kleinschalige woonunits in goed onderhouden woongebouwen.",
+        "imageAlt": "Bakstenen en kalkstenen gevel van een verhuurd Europees appartementencomplex"
+      },
+      {
+        "title": "Meergezinswoningen",
+        "description": "Gehele woongebouwen met meerdere verhuurde wooneenheden, zowel vooroorlogs als naoorlogs gebouwd.",
+        "imageAlt": "Symmetrische voorgevel van een vier verdiepingen tellend Europees meergezinshuis"
+      },
+      {
+        "title": "Residentiële beleggingspanden",
+        "description": "Wooncomplexen en kleinschalige portefeuilles van particuliere beleggers die willen herstructureren of afbouwen.",
+        "imageAlt": "Luchtfoto van een Europees wooncomplex met binnenplaats en groen"
+      }
+    ]
+  },
+  "benefits": {
+    "eyebrow": "Voordelen van directe verkoop",
+    "title": "Ontworpen voor eigenaren die waarde hechten aan eenvoud",
+    "items": [
+      {
+        "title": "Geen makelaarskosten",
+        "description": "Doordat u rechtstreeks met Huurbaken schakelt, zijn er geen bemiddelingskosten of courtage verschuldigd."
+      },
+      {
+        "title": "Overname met lopende huurcontracten",
+        "description": "Wij nemen woningen over inclusief de bestaande huurders en gemaakte afspraken."
+      },
+      {
+        "title": "Flexibele afstemming",
+        "description": "Het tijdpad voor beoordeling en eventuele overdracht wordt in goed overleg op uw wensen afgestemd."
+      },
+      {
+        "title": "Volledig vrijblijvende verkenning",
+        "description": "Een eerste aanvraag of gesprek verplicht u tot niets. U beslist op basis van volledige informatie."
+      }
+    ]
+  },
+  "aboutSection": {
+    "eyebrow": "Over Huurbaken",
+    "title": "Betrokken vastgoedpartner met oog voor de lange termijn",
+    "paragraph1": "Huurbaken is opgezet vanuit de overtuiging dat het verkopen van verhuurd vastgoed overzichtelijker, rustiger en transparanter kan. Waar de reguliere markt vaak gericht is op snelle transacties voor leegstaande woningen, bieden wij een gespecialiseerd aanspreekpunt voor verhuurders.",
+    "paragraph2": "Wij benaderen elk eigendom met respect voor de historie van het gebouw, de belangen van de eigenaar en de woonzekerheid van de zittende huurders.",
+    "cta": "Lees meer over Huurbaken"
+  },
+  "faq": {
+    "eyebrow": "Veelgestelde vragen",
+    "title": "Heldere antwoorden vooraf",
+    "subtitle": "Heeft u een vraag die hier niet bij staat? Neem gerust contact op via het aanvraagformulier.",
+    "viewAll": "Alle vragen bekijken",
+    "items": [
+      {
+        "question": "Kan ik een woning verkopen terwijl er nog huurders in wonen?",
+        "answer": "Ja. Huurbaken richt zich specifiek op de aankoop van verhuurde woningen en meergezinswoningen. Bestaande huurovereenkomsten worden bij overdracht gerespecteerd en ongewijzigd voortgezet."
+      },
+      {
+        "question": "Welke soorten vastgoed neemt Huurbaken in overweging?",
+        "answer": "Wij bekijken onder meer verhuurde appartementen, meergezinswoningen en residentiële beleggingspanden. Zowel losse objecten als meerdere eenheden binnen één gebouw komen in aanmerking voor een eerste beoordeling."
+      },
+      {
+        "question": "Is een eerste aanvraag kosteloos?",
+        "answer": "Ja. Het indienen van uw woninggegevens en een verkennend gesprek zijn volledig kosteloos en vrijblijvend."
+      },
+      {
+        "question": "Welke informatie moet ik aanleveren bij een aanvraag?",
+        "answer": "Voor een eerste kennismaking volstaan het adres, het type woning, het aantal wooneenheden en de huidige verhuursituatie. Aanvullende documenten kunnen eventueel in een later stadium worden besproken."
+      },
+      {
+        "question": "Wat gebeurt er nadat ik mijn gegevens heb verstuurd?",
+        "answer": "Na ontvangst van uw aanvraag beoordelen wij de verstrekte gegevens en nemen wij persoonlijk contact met u op om de situatie en mogelijke vervolgstappen te bespreken."
+      },
+      {
+        "question": "Ben ik na het indienen van een aanvraag verplicht om te verkopen?",
+        "answer": "Nee, geenszins. U zit nergens aan vast en beslist op elk moment zelf of u een eventueel voorstel verder wilt onderzoeken."
+      }
+    ]
+  },
+  "finalCta": {
+    "eyebrow": "Vrijblijvend kennismaken",
+    "title": "Laten we in gesprek gaan over uw woning.",
+    "subtitle": "Deel de belangrijkste kenmerken van uw verhuurde eigendom via het formulier. Wij nemen zorgvuldig en discreet contact met u op.",
+    "button": "Woning vrijblijvend aanmelden"
+  },
+  "footer": {
+    "description": "Directe en zorgvuldige aankoop van verhuurde woningen en meergezinswoningen voor particuliere eigenaren en beleggers.",
+    "navigationTitle": "Navigatie",
+    "legalTitle": "Juridisch",
+    "languageTitle": "Taal",
+    "privacy": "Privacyverklaring",
+    "legalNotice": "Impressum",
+    "contactCta": "Direct contact opnemen",
+    "disclaimer": "Fictief merkconcept (Marstark Assessment). Er worden geen echte bedrijfsregistraties of commerciële diensten gevoerd.",
+    "copyright": "Huurbaken. Conceptuele vastgoedpresentatie."
+  },
+  "pages": {
+    "howItWorks": {
+      "eyebrow": "Werkwijze",
+      "title": "Een helder proces van eerste kennismaking tot overdracht",
+      "subtitle": "Wij geloven in overzichtelijke stappen zonder verrassingen. Zo verloopt een verkenning met Huurbaken.",
+      "detailsTitle": "Wat u in elke fase mag verwachten",
+      "details": [
+        {
+          "step": "Fase 01",
+          "title": "Eerste inventarisatie",
+          "description": "U deelt de locatie, het type vastgoed, het aantal eenheden en de actuele verhuurstatus. Op basis daarvan maken wij een eerste inschatting of het object past binnen onze aankoopfocus."
+        },
+        {
+          "step": "Fase 02",
+          "title": "Verdieping en dialoog",
+          "description": "In een persoonlijk gesprek bespreken wij uw wensen en eventuele bijzonderheden van het pand, zoals lopende huurcontracten, onderhoudsstaat en gewenste planning."
+        },
+        {
+          "step": "Fase 03",
+          "title": "Voorstel en zorgvuldige afronding",
+          "description": "Wanneer beide partijen verder willen, werken wij een transparant voorstel uit. Eventuele verdere stappen verlopen via reguliere notariële en juridische procedures."
+        }
+      ]
+    },
+    "propertyOwners": {
+      "eyebrow": "Voor Eigenaren",
+      "title": "Speciaal ingericht voor particuliere verhuurders en beleggers",
+      "subtitle": "Of u nu één verhuurd appartement bezit of een volledig woongebouw wilt overdragen: wij bieden een rustig en direct alternatief.",
+      "scenariosTitle": "Veelvoorkomende redenen om te verkopen",
+      "scenarios": [
+        {
+          "title": "Afbouwen van actief beheer",
+          "description": "Wanneer het dagelijkse beheer, onderhoud en administratie niet langer passen bij uw persoonlijke situatie of tijdsbesteding."
+        },
+        {
+          "title": "Herstructureren van portefeuille of vermogen",
+          "description": "Wanneer u kapitaal wilt vrijmaken voor andere plannen zonder afhankelijk te zijn van onzekere verkooptrajecten."
+        },
+        {
+          "title": "Erfopvolging of verandering in omstandigheden",
+          "description": "Wanneer een verhuurd pand door familieomstandigheden wordt overgedragen en een overzichtelijke verkoop gewenst is."
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "Over Huurbaken",
+      "title": "Nuchter, degelijk en gericht op continuïteit",
+      "subtitle": "Huurbaken combineert kennis van verhuurd residentieel vastgoed met een persoonlijke en transparante benadering.",
+      "principlesTitle": "Onze uitgangspunten",
+      "principles": [
+        {
+          "title": "Respect voor huurder en verhuurder",
+          "description": "Een duurzame overdracht werkt alleen als alle betrokken partijen duidelijkheid en rust ervaren."
+        },
+        {
+          "title": "Realistische beoordeling",
+          "description": "Geen opgeblazen beloftes of onrealistische garanties, maar een eerlijke en onderbouwde kijk op elk object."
+        },
+        {
+          "title": "Europese degelijkheid",
+          "description": "Zorgvuldige documentatie, heldere communicatie en aandacht voor bouwkundige kwaliteit."
+        }
+      ],
+      "noteTitle": "Over dit project",
+      "noteBody": "Huurbaken is een fictief Duits vastgoedmerk dat is ontwikkeld als onderdeel van een technische praktijkopdracht. Alle vermelde diensten en bedrijfsinformatie zijn conceptueel."
+    },
+    "privacy": {
+      "eyebrow": "Privacyverklaring",
+      "title": "Zorgvuldige omgang met uw gegevens",
+      "subtitle": "Laatst bijgewerkt voor deze conceptuele website.",
+      "sections": [
+        {
+          "heading": "1. Doel van gegevensverwerking",
+          "body": "Gegevens die via het woningaanvraagformulier worden verzonden (zoals naam, contactgegevens en objectinformatie) worden uitsluitend gebruikt om de aanvraag te registreren en te beoordelen."
+        },
+        {
+          "heading": "2. Opslag en beveiliging",
+          "body": "Ingezonden aanvragen worden via een beveiligde serververbinding gevalideerd en opgeslagen in de geconfigureerde databaseomgeving. Er worden geen databasegegevens openbaar gedeeld."
+        },
+        {
+          "heading": "3. Testgegevens",
+          "body": "Omdat Huurbaken een fictief conceptbedrijf is binnen een technische beoordeling, wordt verzocht uitsluitend fictieve testgegevens in te vullen."
+        }
+      ]
+    },
+    "legal": {
+      "eyebrow": "Impressum",
+      "title": "Juridische kennisgeving",
+      "subtitle": "Informatie over de status van Huurbaken.",
+      "sections": [
+        {
+          "heading": "Fictieve bedrijfsstatus",
+          "body": "Huurbaken is een fictief Duits vastgoedmerk. Er bestaat geen geregistreerde onderneming onder deze naam en er worden geen werkelijke vastgoedtransacties uitgevoerd."
+        },
+        {
+          "heading": "Bedrijfs- en registratiegegevens",
+          "body": "Handelsregister, btw-nummer en vestigingsadres zijn bewust niet opgenomen en gemarkeerd als in afwachting / fictief voor beoordelingsdoeleinden."
+        }
+      ]
+    }
+  },
+  "contactPage": {
+    "eyebrow": "Contact & Aanvraag",
+    "title": "Vertel ons meer over uw verhuurde woning",
+    "subtitle": "Vul onderstaand formulier in voor een vrijblijvende eerste verkenning. Uw gegevens worden vertrouwelijk behandeld.",
+    "asideTitle": "Wat gebeurt er na verzending?",
+    "asidePoints": [
+      "Uw aanvraag wordt veilig opgeslagen en gecontroleerd.",
+      "Wij bekijken het type object, het aantal eenheden en de verhuursituatie.",
+      "U ontvangt een persoonlijke terugkoppeling zonder enige verkoopverplichting."
+    ],
+    "testNotice": "Let op: Huurbaken is een fictief conceptmerk. Gebruik bij het testen uitsluitend fictieve gegevens."
+  },
+  "form": {
+    "compactTitle": "Woningaanvraag",
+    "personalSection": "Uw contactgegevens",
+    "propertySection": "Gegevens van het object",
+    "fullName": "Volledige naam",
+    "fullNamePlaceholder": "Bijv. Jan van den Berg",
+    "email": "E-mailadres",
+    "emailPlaceholder": "naam@voorbeeld.nl",
+    "phone": "Telefoonnummer",
+    "phonePlaceholder": "+31 6 1234 5678",
+    "propertyAddress": "Adres van de woning",
+    "propertyAddressPlaceholder": "Straatnaam en huisnummer",
+    "postalCode": "Postcode",
+    "postalCodePlaceholder": "1011 AB",
+    "city": "Plaats",
+    "cityPlaceholder": "Bijv. Utrecht of Düsseldorf",
+    "propertyType": "Type vastgoed",
+    "propertyTypePlaceholder": "Selecteer type vastgoed",
+    "propertyTypes": {
+      "rented_apartment": "Verhuurd appartement",
+      "multi_family": "Meergezinswoning / woongebouw",
+      "residential_investment": "Residentieel beleggingspand",
+      "other": "Overig residentieel vastgoed"
+    },
+    "residentialUnits": "Aantal wooneenheden",
+    "residentialUnitsPlaceholder": "Bijv. 4",
+    "occupancyStatus": "Huidige verhuurstatus",
+    "occupancyStatusPlaceholder": "Selecteer verhuurstatus",
+    "occupancyStatuses": {
+      "fully_rented": "Volledig verhuurd",
+      "partially_rented": "Gedeeltelijk verhuurd",
+      "vacant_or_mixed": "Leegstaand / gemengd gebruik"
+    },
+    "message": "Aanvullende toelichting (optioneel)",
+    "messagePlaceholder": "Deel eventuele bijzonderheden over de huurovereenkomsten, onderhoudsstaat of gewenste planning.",
+    "privacyConsent": "Ik ga akkoord met de verwerking van deze gegevens conform de privacyverklaring en begrijp dat deze aanvraag geheel vrijblijvend is.",
+    "submit": "Vrijblijvende aanvraag versturen",
+    "submitting": "Aanvraag wordt verstuurd...",
+    "successTitle": "Uw aanvraag is ontvangen",
+    "successBody": "Hartelijk dank voor uw bericht. Uw woninggegevens zijn veilig opgeslagen onder referentie",
+    "successAction": "Nog een object aanmelden",
+    "errorConfigTitle": "Databaseconfiguratie vereist",
+    "errorConfigBody": "De aanvraag kon niet worden opgeslagen omdat de serverdatabase nog niet is geconfigureerd (MONGODB_URI ontbreekt).",
+    "errorGenericTitle": "Verzenden mislukt",
+    "errorGenericBody": "Er is een fout opgetreden bij het verwerken van uw aanvraag. Controleer uw gegevens en probeer het opnieuw.",
+    "errorRateLimit": "U heeft recent al meerdere aanvragen verstuurd. Probeer het later opnieuw.",
+    "validation": {
+      "fullNameRequired": "Vul uw volledige naam in (minimaal 2 tekens).",
+      "emailInvalid": "Vul een geldig e-mailadres in.",
+      "phoneRequired": "Vul een geldig telefoonnummer in.",
+      "propertyAddressRequired": "Vul het adres van de woning in.",
+      "postalCodeRequired": "Vul een geldige postcode in.",
+      "cityRequired": "Vul de plaatsnaam in.",
+      "propertyTypeRequired": "Selecteer het type vastgoed.",
+      "residentialUnitsMin": "Geef minimaal 1 wooneenheid op.",
+      "occupancyStatusRequired": "Selecteer de huidige verhuurstatus.",
+      "privacyConsentRequired": "Ga akkoord met de privacyverklaring om verder te gaan."
+    }
+  }
+}

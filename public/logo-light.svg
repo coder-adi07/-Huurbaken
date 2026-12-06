@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 42" width="210" height="42" fill="none" role="img" aria-label="Huurbaken">
+  <!-- Architectural Skyline / Gable Mark in Warm Brass -->
+  <g transform="translate(2, 4)">
+    <path d="M4 32V14L13 8V32" stroke="#C5A46D" stroke-width="1.8" stroke-linejoin="miter"/>
+    <path d="M13 32V4L23 10V32" stroke="#C5A46D" stroke-width="1.8" stroke-linejoin="miter"/>
+    <path d="M23 32V15L32 19V32" stroke="#C5A46D" stroke-width="1.8" stroke-linejoin="miter"/>
+    <line x1="1" y1="32" x2="35" y2="32" stroke="#C5A46D" stroke-width="1.8"/>
+    <rect x="7" y="16" width="3" height="4" fill="#C5A46D"/>
+    <rect x="16.5" y="11" width="3" height="4.5" fill="#C5A46D"/>
+    <rect x="16.5" y="19" width="3" height="4.5" fill="#C5A46D"/>
+    <rect x="26" y="21" width="3" height="4" fill="#C5A46D"/>
+  </g>
+  <!-- Editorial Wordmark -->
+  <text x="45" y="28" fill="#F7F5F0" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="500" letter-spacing="0.02em">Huurbaken</text>
+</svg>
